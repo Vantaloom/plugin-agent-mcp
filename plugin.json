@@ -1,0 +1,23 @@
+{
+  "id": "builtin.agent-mcp",
+  "name": "MCP 服务",
+  "version": "3.0.1",
+  "category": "builtin",
+  "locked": false,
+  "defaultEnabled": true,
+  "routes": [
+    "/vantaloom.plugins.agent_mcp.v1.AgentMcpService/"
+  ],
+  "provides": [
+    "agent.mcp",
+    "harness.capability.agent-mcp",
+    "resources.processes.agent-mcp"
+  ],
+  "inject": [
+    "session.files",
+    "harness"
+  ],
+  "optionalInject": [
+    "acp-host"
+  ]
+}
