@@ -28,7 +28,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: Vantaloom/Vantaloom-plugins
-          ref: 062ff5e225dcb86d21d9283615db2baaf71b12f5
+          ref: plugin-sdk
           path: Vantaloom-ui
           persist-credentials: false
 
